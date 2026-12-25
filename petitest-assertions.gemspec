@@ -8,7 +8,7 @@ Gem::Specification.new do |spec|
   spec.authors = ["Ryo Nakamura"]
   spec.email = ["r7kamura@gmail.com"]
   spec.summary = "Assertions for Petitest."
-  spec.homepage = "https://github.com/petitest/petitest-assertions"
+  spec.homepage = "https://github.com/r7kamura/petitest-assertions"
   spec.license = "MIT"
 
   spec.files = `git ls-files -z`.split("\x0").reject do |f|
